@@ -1,0 +1,9 @@
+/* Higher contrast and more readable type over the parchment texture. */
+.scroll-message{color:#4a1b0c!important;font-family:var(--serif),Georgia,serif!important;font-style:italic!important;font-weight:700!important;font-size:clamp(28px,2.8vw,38px)!important;text-shadow:0 1px 1px rgba(255,235,185,.9)}
+.announcement-body{color:#2d2018!important;font-family:var(--serif),Georgia,serif!important;font-size:clamp(16px,1.3vw,19px)!important;font-weight:600!important;line-height:1.48!important;text-shadow:0 1px 1px rgba(255,239,203,.85)}
+.announcement-sign{color:#6b2b16!important;font-family:var(--serif),Georgia,serif!important;font-size:clamp(15px,1.2vw,18px)!important;font-style:italic!important;font-weight:600!important;text-shadow:0 1px 1px rgba(255,235,185,.85)}
+@media(max-width:760px){
+  .scroll-message{font-size:clamp(22px,5.4vw,32px)!important}
+  .announcement-body{font-size:clamp(14px,3.4vw,16px)!important;line-height:1.42!important}
+  .announcement-sign{font-size:14px!important}
+}

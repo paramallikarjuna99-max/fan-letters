@@ -1,0 +1,46 @@
+/* Dark, cream and gold palette from the supplied page screenshot. */
+body{background:#171310;color:#f4eee2}
+.topbar,footer{background:#171310;border-color:rgba(214,183,115,.18)}
+.brand{color:#f4eee2}.brand-mark{color:#d6b773}.top-note{color:#aaa092}.top-link,.back-top{color:#d6b773}
+.hero{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:3%;align-items:center;min-height:620px;padding:76px 7% 68px;background:#171310;overflow:hidden}
+.hero-copy{display:block;position:relative;inset:auto;max-width:510px;text-align:left;color:#f4eee2}
+.hero-copy .eyebrow{justify-content:flex-start;color:#d6b773;font-size:9px}
+.hero-copy .eyebrow span{background:#d6b773}
+.hero-copy h1{font-size:clamp(62px,7.2vw,98px);line-height:.88;margin:30px 0;color:#f4eee2}
+.hero-copy h1 em{color:#d6b773}
+.hero-copy .intro{display:block;max-width:400px;margin:24px 0 0;color:#bcb2a5;font:13px/1.9 var(--sans)}
+.hero-copy .scroll-cue{display:inline-flex;color:#d6b773;margin-top:32px}
+.hero-art{position:relative;inset:auto;width:100%;height:auto;display:grid;place-items:center;background:transparent;perspective:none}
+.scroll-stage{position:relative;inset:auto;width:min(100%,720px);height:auto;aspect-ratio:1166/718;max-width:none;max-height:none;transform:none;background:url("royal-scroll-final-clean.png") center / 100% 100% no-repeat}
+.scroll-sheet{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;padding:0!important;display:block!important;overflow:visible!important;transform:none!important;clip-path:none!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;cursor:pointer}
+.scroll-sheet:before,.scroll-sheet:after{content:none!important}
+.letter-copy{position:absolute;top:20%;left:16%;right:16%;text-align:center;opacity:1;transition:opacity .22s ease}
+.letter-copy.fading{opacity:0}
+.scroll-message{position:static!important;max-width:none!important;margin:0 0 12px!important;color:#652d15!important;font:italic 600 clamp(24px,2.5vw,34px)/1.06 var(--serif)!important;letter-spacing:0!important}
+.announcement-body{position:static!important;max-width:520px!important;margin:0 auto!important;color:#56391f!important;text-align:center;font:500 clamp(14px,1.2vw,16px)/1.45 var(--serif)!important}
+.announcement-sign{position:static!important;display:block;margin-top:16px;color:#80431d!important;font:italic clamp(14px,1.2vw,16px) var(--serif)!important}
+.scroll-stage .scroll-roll,.scroll-stage .rolled-scroll{display:none!important}
+.scroll-stage .scroll-seal{position:absolute;z-index:5;left:51.5%;right:auto;top:auto;bottom:3%;width:clamp(48px,5.2vw,74px);height:clamp(48px,5.2vw,74px);transform:translateX(-50%);border:0;border-radius:50%;padding:0;color:transparent;background:transparent;box-shadow:none;cursor:pointer}
+.scroll-stage .scroll-seal:hover{transform:translateX(-50%) scale(1.05);filter:none}
+.scroll-stage .announcement-controls{display:none!important}
+.scroll-stage .announcement-controls button{position:absolute;bottom:8%;width:32px;height:32px;border:1px solid #b68b53;border-radius:50%;background:#281c15;color:#e6c27e;font-size:16px;pointer-events:auto}
+.scroll-stage .announcement-controls button:first-child{left:17%}.scroll-stage .announcement-controls button:last-child{right:17%}
+.scroll-stage .announcement-controls span{display:none}
+.hero-foot{display:none}
+footer{border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;gap:34px;min-height:auto;padding:56px 8% 64px}
+  .hero-copy{max-width:600px}
+  .hero-copy h1{font-size:clamp(55px,13vw,82px);margin:24px 0}
+  .hero-copy .intro{margin-top:18px}
+  .hero-copy .scroll-cue{margin-top:22px}
+  .hero-art{width:100%}
+  .scroll-stage{width:min(100%,600px)}
+  .letter-copy{top:21%;left:16%;right:16%}
+  .scroll-message{font-size:clamp(19px,4.8vw,30px)!important;margin-bottom:8px!important}
+  .announcement-body{font-size:clamp(11px,2.5vw,14px)!important;line-height:1.35!important}
+  .announcement-sign{font-size:12px!important;margin-top:10px}
+  .scroll-stage .scroll-seal{width:52px;height:52px}
+  .scroll-stage .announcement-controls button{width:28px;height:28px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.letter-copy{transition:none}}

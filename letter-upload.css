@@ -1,0 +1,7 @@
+.upload-area{margin-top:24px;max-width:390px}
+.upload-button{display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border:1px solid #d6b773;background:#241a14;color:#e2c17d;font:600 9px var(--sans);letter-spacing:.18em;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.upload-button:hover{background:#d6b773;color:#211811;transform:translateY(-1px)}
+.upload-button:focus-visible{outline:2px solid #f5dfaa;outline-offset:3px}
+.upload-help{margin:9px 0 0;color:#978b7b;font:10px/1.5 var(--sans)}
+.upload-status{display:block;min-height:16px;margin-top:7px;color:#d6b773;font:10px/1.5 var(--sans)}
+@media(max-width:760px){.upload-area{margin-top:17px}.upload-help{max-width:300px}}

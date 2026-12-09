@@ -1,0 +1,35 @@
+/* Use the supplied scroll artwork unchanged; only the letter copy is interactive. */
+body{background:#fff;color:#4e2b18}
+.topbar,footer{background:#fff;border-color:#e4dac7}
+.brand{color:#4e2b18}.top-note{color:#806443}.top-link,.back-top{color:#8d4c1c}
+.hero{display:grid;place-items:center;position:relative;min-height:calc(100vh - 86px);padding:12px 0 24px;overflow:visible;background:#fff}
+.hero-copy,.hero-foot{display:none}
+.hero-art{position:relative;inset:auto;width:100%;height:auto;display:grid;place-items:center;background:transparent;perspective:none}
+.scroll-stage{position:relative;inset:auto;width:min(96vw,1100px);height:auto;aspect-ratio:1166/718;max-width:none;max-height:none;transform:none;background:url("royal-scroll-final-clean.png") center / 100% 100% no-repeat}
+.scroll-sheet{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;padding:0!important;display:block!important;overflow:visible!important;transform:none!important;clip-path:none!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;cursor:pointer}
+.scroll-sheet:before,.scroll-sheet:after{content:none!important}
+.letter-copy{position:absolute;top:19%;left:18%;right:18%;text-align:center;opacity:1;transition:opacity .22s ease}
+.letter-copy.fading{opacity:0}
+.scroll-message{position:static!important;max-width:none!important;margin:0 0 15px!important;color:#652d15!important;font:italic 600 clamp(25px,3.2vw,43px)/1.08 var(--serif)!important;letter-spacing:0!important}
+.announcement-body{position:static!important;max-width:720px!important;margin:0 auto!important;color:#56391f!important;text-align:center;font:500 clamp(15px,1.55vw,20px)/1.48 var(--serif)!important}
+.announcement-sign{position:static!important;display:block;margin-top:24px;color:#80431d!important;font:italic clamp(15px,1.5vw,20px) var(--serif)!important}
+.scroll-stage .scroll-roll,.scroll-stage .rolled-scroll{display:none!important}
+.scroll-stage .scroll-seal{position:absolute;z-index:5;left:51.5%;right:auto;top:auto;bottom:2.5%;width:clamp(54px,10.8vw,126px);height:clamp(54px,10.8vw,126px);transform:translateX(-50%);border:0;border-radius:50%;padding:0;color:transparent;background:transparent;box-shadow:none;cursor:pointer}
+.scroll-stage .scroll-seal:hover{transform:translateX(-50%) scale(1.05);filter:none}
+.scroll-stage .announcement-controls{position:absolute;inset:0;z-index:6;display:block;transform:none;pointer-events:none}
+.scroll-stage .announcement-controls button{position:absolute;bottom:5%;width:38px;height:38px;border:1px solid #8e511f;border-radius:50%;background:#741e19;color:#ffe1a0;font-size:18px;pointer-events:auto}
+.scroll-stage .announcement-controls button:first-child{left:17%}.scroll-stage .announcement-controls button:last-child{right:17%}
+.scroll-stage .announcement-controls span{display:none}
+@media(max-height:760px) and (min-width:701px){.scroll-stage{width:auto;height:calc(100vh - 112px);aspect-ratio:1166/718;max-width:96vw}}
+@media(max-width:700px){
+  .hero{min-height:calc(100svh - 72px);padding:8px 0 18px}
+  .scroll-stage{width:min(96vw,560px);height:auto;aspect-ratio:1166/718}
+  .letter-copy{top:20%;left:16%;right:16%}
+  .scroll-message{font-size:clamp(19px,5.2vw,28px)!important;margin-bottom:8px!important}
+  .announcement-body{font-size:clamp(11px,2.9vw,14px)!important;line-height:1.35!important}
+  .announcement-sign{font-size:12px!important;margin-top:12px}
+  .scroll-stage .scroll-seal{width:54px;height:54px;bottom:2.5%}
+  .scroll-stage .announcement-controls button{width:30px;height:30px;font-size:15px;bottom:5%}
+  .scroll-stage .announcement-controls button:first-child{left:14%}.scroll-stage .announcement-controls button:last-child{right:14%}
+}
+@media(prefers-reduced-motion:reduce){.letter-copy{transition:none}}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#17110e" />
+  <title>Letters for Rohit | Bigg Boss Fans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="royal-scroll-background.css" />
+  <link rel="stylesheet" href="screenshot-theme.css" />
+  <link rel="stylesheet" href="scroll-size.css" />
+  <link rel="stylesheet" href="letter-upload.css" />
+  <link rel="stylesheet" href="letter-reading.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Letters for Rohit home"><span class="brand-mark">♛</span><span>LETTERS FOR<br /><small>ROHIT’S FAMILY &amp; FANS</small></span></a>
+    <a class="top-link" href="#announcement">FAN LETTERS <span>↘</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> ROHIT’S FAMILY &amp; FANS</p>
+        <h1 id="hero-title">Dear Rohit,<br />from your <em>fans.</em></h1>
+        <p class="intro">A collection of fan letters for Rohit from the Bigg Boss audience. Turn the page to read messages of support, appreciation, and encouragement.</p>
+        <div class="upload-area">
+          <button class="upload-button" id="upload-button" type="button">UPLOAD LETTERS</button>
+          <input id="letter-files" type="file" accept=".txt,.json,text/plain,application/json" multiple hidden />
+          <p class="upload-help">Choose .txt files or a .json file with title, body, and sign.</p>
+          <span class="upload-status" id="upload-status" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="hero-art" id="announcement" aria-label="Bigg Boss fan letters for Rohit">
+        <div class="scroll-stage" id="scroll-stage">
+          <div class="scroll-sheet" id="scroll-sheet" aria-live="polite">
+            <div class="letter-copy" id="letter-copy">
+              <h2 class="scroll-message" id="announcement-title"></h2>
+              <p class="announcement-body" id="announcement-body"></p>
+              <span class="announcement-sign" id="announcement-sign"></span>
+            </div>
+          </div>
+          <button class="scroll-seal" id="next-announcement" type="button" aria-label="Next fan letter">♛</button>
+          <div class="announcement-controls"><button id="previous-announcement" type="button" aria-label="Previous announcement">←</button><span id="announcement-count"></span><button id="next-announcement-text" type="button" aria-label="Next announcement">→</button></div>
+        </div>
+      </div>
+      <div class="hero-foot"><span>MESSAGES OF SUPPORT FOR ROHIT</span><span>USE THE ARROWS TO TURN THE PAGE ↓</span></div>
+    </section>
+
+  </main>
+
+  <footer><a class="brand" href="#top"><span class="brand-mark">♛</span><span>LETTERS FOR<br /><small>ROHIT’S FAMILY &amp; FANS</small></span></a><span>WITH LOVE FROM THE FANS</span><a href="#top" class="back-top">BACK TO THE TOP ↑</a></footer>
+</body>
+</html>

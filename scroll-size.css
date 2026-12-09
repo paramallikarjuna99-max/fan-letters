@@ -1,0 +1,9 @@
+/* Desktop scroll size and placement from the user's red guide marks. */
+@media(min-width:761px){
+  .hero-art{transform:translate(12px,-7vh)}
+  .scroll-stage{width:min(calc(100% + 8px),728px);height:min(69.3vh,450px);aspect-ratio:auto}
+}
+@media(max-width:760px){
+  .hero-art{transform:none}
+  .scroll-stage{width:min(100%,600px);height:auto;aspect-ratio:1166/718}
+}
